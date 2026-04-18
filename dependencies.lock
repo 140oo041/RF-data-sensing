@@ -1,0 +1,88 @@
+dependencies:
+  espp/base_component:
+    component_hash: 695b1a9985af8b7ce74f0750b46e67d82fb7e5e847bcb6f82c29c7ca52b2e297
+    dependencies:
+    - name: espp/logger
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=1.0'
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.0.34
+  espp/format:
+    component_hash: 0bcf9e24c5748d8de5c5368941baed281b4951f68a84f1f20a178535c4e2da4b
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.0.34
+  espp/logger:
+    component_hash: 5ce7b81bbc402def13d580d9a9763b142118dd466903a3895d6dbcb1aa1cfb91
+    dependencies:
+    - name: espp/format
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=1.0'
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.0.34
+  espp/nvs:
+    component_hash: c36d21cfabeb7df3f729b009c19e5b32c73b021b1f22cef3f2995453e2ce3825
+    dependencies:
+    - name: espp/base_component
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=1.0'
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.34
+  espressif/ble_conn_mgr:
+    component_hash: c14434574b1883e8e030cd42658f06ffa2316b13a080e329756802685e30e6c3
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.1.5
+  espressif/cmake_utilities:
+    component_hash: 351350613ceafba240b761b4ea991e0f231ac7a9f59a9ee901f751bddc0bb18f
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.1'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.5.3
+  idf:
+    source:
+      type: idf
+    version: 5.5.2
+direct_dependencies:
+- espp/nvs
+- espressif/ble_conn_mgr
+- idf
+manifest_hash: 90236c0a0a170216983bedaebbad6e82772b6e8f1ace9bb00983b025b8b455e5
+target: esp32
+version: 2.0.0
